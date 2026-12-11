@@ -11,3 +11,5 @@ The mains features of the SAFA format are as follows :
 	→ This organization makes adding new elements much easier.
 
 The format is stored in little-endian or big-endian byte order depending on the computer architecture.
+
+Documentation link : https://docs.google.com/document/d/1FAACjxkwE2baNm8-J8ibQ6eOXE3hlahLA8bMjTF5Mek/edit?usp=sharing 
