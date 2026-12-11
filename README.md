@@ -3,14 +3,10 @@
 **Main features** :
 
 The mains features of the SAFA format are as follows : 
-
 **Archiving** : Multiple files can be merged in a single container making sharing and storage easier.
-
 **Compression** : Each file can be compressed using zlib or left untouched.
 → considering file formats such as jpg and png are already compressed, compressing them again is useless and sometimes makes them larger.
-
 **Individual access** : each file can be accessed without browsing the entire archive.
-
 **Clear organization** : The archive is divided in 3 parts : The archive header containing information about the archive in general, all files one after the other and the file info table containing the information about each file in the same order as files data.
 	→ This organization makes adding new elements much easier.
 
